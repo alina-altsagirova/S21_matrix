@@ -1,4 +1,4 @@
-# S21_matrix
+# matrix
 
 Implementation of the `matrix.h` library in C. This project provides a comprehensive set of operations for manipulating matrices, developed with a focus on precision and structural integrity.
 
